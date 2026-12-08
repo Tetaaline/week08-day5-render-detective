@@ -2,6 +2,7 @@ import ParentChildLab from "./labs/ParentChildLab.jsx"
 import SameValueLab from "./labs/SameValueLab.jsx"
 import DraftInputLab from "./labs/DraftInputLab.jsx"
 import StudentListLab from "./labs/StudentListLab.jsx"
+import ContactsApp from "./contacts/ContactsApp.jsx"
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
       <SameValueLab />
       <DraftInputLab />
       <StudentListLab />
+      <ContactsApp />
     </main>
   )
 }
