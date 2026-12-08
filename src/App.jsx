@@ -1,5 +1,6 @@
 import ParentChildLab from "./labs/ParentChildLab.jsx"
 import SameValueLab from "./labs/SameValueLab.jsx"
+import DraftInputLab from "./labs/DraftInputLab.jsx"
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
       <p className="text-gray-600">Open the browser console to see the render logs.</p>
       <ParentChildLab />
       <SameValueLab />
+      <DraftInputLab />
     </main>
   )
 }
